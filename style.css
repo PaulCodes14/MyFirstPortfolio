@@ -32,6 +32,7 @@ header {
     display: flex;
     justify-content: ;
     align-items: center;
+    gap: 450px;
 }
 .logo {
     display: flex;
